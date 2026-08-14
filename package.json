@@ -1,0 +1,33 @@
+{
+  "name": "dsh-system-notify",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness 系统通知插件：任务结束或出现审批提示时，通过 macOS 系统通知 + 提示音提醒用户。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "plugin",
+    "notification",
+    "notify",
+    "sound",
+    "macos"
+  ],
+  "license": "MIT"
+}

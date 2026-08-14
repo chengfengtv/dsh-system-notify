@@ -1,0 +1,5 @@
+# dsh-system-notify 的 bundle patch：插入插件行。
+# host 半 = 包默认导出（lib/index.js），无需 client 半（纯后台通知）。
+- insert:
+    - id: system-notify
+      name: dsh-system-notify
