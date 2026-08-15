@@ -1,0 +1,11 @@
+diff --git a/packages/host/apiproxy/src/api-proxy.ts b/packages/host/apiproxy/src/api-proxy.ts
+--- a/packages/host/apiproxy/src/api-proxy.ts
++++ b/packages/host/apiproxy/src/api-proxy.ts
+@@ -253,7 +253,12 @@ function referencedImage(events: readonly SessionEvent[], attachmentId: string):
+-const PRODUCT_SETTINGS_NAMESPACES = new Set(['ui-onboarding', AGENT_PRESET_SETTINGS_NAMESPACE])
++const PRODUCT_SETTINGS_NAMESPACES = new Set([
++  'ui-onboarding',
++  AGENT_PRESET_SETTINGS_NAMESPACE,
++  // Third-party notification plugin preferences shown in General settings.
++  'dsh-system-notify',
++])
